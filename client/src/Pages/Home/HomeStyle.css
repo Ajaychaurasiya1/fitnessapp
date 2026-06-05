@@ -1,0 +1,15 @@
+.home-section {
+  padding: 40px 60px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+@media (max-width: 900px) {
+  .home-section {
+    flex-direction: column;
+    align-items: center;
+    padding: 24px;
+  }
+}

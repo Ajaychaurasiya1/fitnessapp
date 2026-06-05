@@ -1,0 +1,93 @@
+.records {
+  flex: 1;
+  max-width: 640px;
+}
+
+.records__heading {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: var(--text-dark);
+}
+
+.record {
+  background-color: white;
+  padding: 20px 24px;
+  box-shadow: rgba(50, 50, 93, 0.15) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.2) 0px 1px 3px -1px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.record__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.record__header h3 {
+  color: var(--primary);
+  font-size: 18px;
+}
+
+.record__badge {
+  font-size: 11px;
+  color: white;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.record__details {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.record__volume {
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.record__notes {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.record__actions {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  gap: 8px;
+}
+
+.record__btn {
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: opacity 0.2s;
+}
+
+.record__btn:hover {
+  opacity: 0.85;
+}
+
+.record__btn--edit {
+  background: var(--primary);
+  color: white;
+}
+
+.record__btn--delete {
+  background: var(--error);
+  color: white;
+}

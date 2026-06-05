@@ -1,0 +1,31 @@
+.templates {
+  margin-bottom: 16px;
+}
+
+.templates__label {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.templates__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.templates__chip {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.templates__chip:hover {
+  background: #f0faf6;
+  transform: scale(1.04);
+}
